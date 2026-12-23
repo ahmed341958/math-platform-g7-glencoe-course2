@@ -1,0 +1,366 @@
+{
+  "chapterId": "g7-ch01-ratio-proportional-reasoning",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 1: Ratio and Proportional Reasoning",
+  "lessons": [
+    {
+      "code": "1-1",
+      "title": "Rates",
+      "page": "1"
+    },
+    {
+      "code": "1-2",
+      "title": "Complex Fractions and Unit Rates",
+      "page": "6"
+    },
+    {
+      "code": "1-3",
+      "title": "Convert Unit Rates",
+      "page": "11"
+    },
+    {
+      "code": "1-4",
+      "title": "Proportional and Nonproportional Relationships",
+      "page": "16"
+    },
+    {
+      "code": "1-6",
+      "title": "Solve Proportional Relationships",
+      "page": "21"
+    },
+    {
+      "code": "1-7",
+      "title": "Constant Rate of Change",
+      "page": "26"
+    },
+    {
+      "code": "1-8",
+      "title": "Slope",
+      "page": "31"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch01-ratio-proportional-reasoning.json",
+  "questions": [
+    {
+      "id": "g7-ch01-q01",
+      "prompt": "A car travels 120 miles in 5 hours. What is the unit rate?",
+      "choices": [
+        "19 mi/hr",
+        "34 mi/hr",
+        "600 mi/hr",
+        "24 mi/hr"
+      ],
+      "correctIndex": 3,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "120 \u00f7 5 = 24 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q02",
+      "prompt": "A car travels 210 miles in 3 hours. What is the unit rate?",
+      "choices": [
+        "65 mi/hr",
+        "80 mi/hr",
+        "70 mi/hr",
+        "630 mi/hr"
+      ],
+      "correctIndex": 2,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "210 \u00f7 3 = 70 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q03",
+      "prompt": "A car travels 240 miles in 3 hours. What is the unit rate?",
+      "choices": [
+        "720 mi/hr",
+        "80 mi/hr",
+        "90 mi/hr",
+        "75 mi/hr"
+      ],
+      "correctIndex": 1,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "240 \u00f7 3 = 80 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q04",
+      "prompt": "A car travels 180 miles in 4 hours. What is the unit rate?",
+      "choices": [
+        "720 mi/hr",
+        "40 mi/hr",
+        "55 mi/hr",
+        "45 mi/hr"
+      ],
+      "correctIndex": 3,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "180 \u00f7 4 = 45 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q05",
+      "prompt": "A car travels 210 miles in 6 hours. What is the unit rate?",
+      "choices": [
+        "30 mi/hr",
+        "1260 mi/hr",
+        "35 mi/hr",
+        "45 mi/hr"
+      ],
+      "correctIndex": 2,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "210 \u00f7 6 = 35 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q06",
+      "prompt": "A car travels 180 miles in 3 hours. What is the unit rate?",
+      "choices": [
+        "60 mi/hr",
+        "55 mi/hr",
+        "70 mi/hr",
+        "540 mi/hr"
+      ],
+      "correctIndex": 0,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "180 \u00f7 3 = 60 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q07",
+      "prompt": "A car travels 150 miles in 5 hours. What is the unit rate?",
+      "choices": [
+        "30 mi/hr",
+        "40 mi/hr",
+        "750 mi/hr",
+        "25 mi/hr"
+      ],
+      "correctIndex": 0,
+      "hint": "Divide total distance by total time.",
+      "solutionSteps": [
+        "150 \u00f7 5 = 30 miles per hour."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch01-q08",
+      "prompt": "Solve the proportion: 6/3 = 18/x",
+      "choices": [
+        "6",
+        "12",
+        "18",
+        "9"
+      ],
+      "correctIndex": 3,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "6 \u00d7 3 = 18, so x = 3 \u00d7 3 = 9."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q09",
+      "prompt": "Solve the proportion: 4/7 = 8/x",
+      "choices": [
+        "14",
+        "7",
+        "8",
+        "16"
+      ],
+      "correctIndex": 0,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "4 \u00d7 2 = 8, so x = 7 \u00d7 2 = 14."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q10",
+      "prompt": "Solve the proportion: 6/3 = 18/x",
+      "choices": [
+        "18",
+        "9",
+        "6",
+        "12"
+      ],
+      "correctIndex": 1,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "6 \u00d7 3 = 18, so x = 3 \u00d7 3 = 9."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q11",
+      "prompt": "Solve the proportion: 2/8 = 12/x",
+      "choices": [
+        "54",
+        "12",
+        "48",
+        "40"
+      ],
+      "correctIndex": 2,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "2 \u00d7 6 = 12, so x = 8 \u00d7 6 = 48."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q12",
+      "prompt": "Solve the proportion: 3/4 = 6/x",
+      "choices": [
+        "10",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "3 \u00d7 2 = 6, so x = 4 \u00d7 2 = 8."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q13",
+      "prompt": "Solve the proportion: 6/3 = 36/x",
+      "choices": [
+        "36",
+        "15",
+        "24",
+        "18"
+      ],
+      "correctIndex": 3,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "6 \u00d7 6 = 36, so x = 3 \u00d7 6 = 18."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q14",
+      "prompt": "Solve the proportion: 4/6 = 8/x",
+      "choices": [
+        "6",
+        "14",
+        "12",
+        "8"
+      ],
+      "correctIndex": 2,
+      "hint": "Find the scale factor or cross-multiply.",
+      "solutionSteps": [
+        "4 \u00d7 2 = 8, so x = 6 \u00d7 2 = 12."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch01-q15",
+      "prompt": "Find the slope of the line passing through (3, 4) and (7, -8).",
+      "choices": [
+        "-3",
+        "-2",
+        "3",
+        "-5"
+      ],
+      "correctIndex": 0,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (-8 - 4) / (7 - 3) = -12/4 = -3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q16",
+      "prompt": "Find the slope of the line passing through (2, 5) and (5, -1).",
+      "choices": [
+        "-1",
+        "-2",
+        "2",
+        "-4"
+      ],
+      "correctIndex": 1,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (-1 - 5) / (5 - 2) = -6/3 = -2."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q17",
+      "prompt": "Find the slope of the line passing through (1, 5) and (4, 17).",
+      "choices": [
+        "5",
+        "4",
+        "2",
+        "-4"
+      ],
+      "correctIndex": 1,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (17 - 5) / (4 - 1) = 12/3 = 4."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q18",
+      "prompt": "Find the slope of the line passing through (1, 2) and (6, 22).",
+      "choices": [
+        "5",
+        "-4",
+        "4",
+        "2"
+      ],
+      "correctIndex": 2,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (22 - 2) / (6 - 1) = 20/5 = 4."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q19",
+      "prompt": "Find the slope of the line passing through (4, 3) and (9, 23).",
+      "choices": [
+        "2",
+        "4",
+        "-4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (23 - 3) / (9 - 4) = 20/5 = 4."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch01-q20",
+      "prompt": "Find the slope of the line passing through (4, 6) and (7, 12).",
+      "choices": [
+        "3",
+        "-2",
+        "2",
+        "0"
+      ],
+      "correctIndex": 2,
+      "hint": "Use m = (y\u2082 - y\u2081) / (x\u2082 - x\u2081).",
+      "solutionSteps": [
+        "m = (12 - 6) / (7 - 4) = 6/3 = 2."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

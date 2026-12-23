@@ -1,0 +1,433 @@
+{
+  "platformTitle": "Math Platform (Grade 7)",
+  "version": "2.0-g7-glencoe-full-edition",
+  "grades": [
+    {
+      "grade": 7,
+      "label": "Grade 7",
+      "courses": [
+        {
+          "id": "g7-glencoe-course2",
+          "title": "Glencoe Math Course 2",
+          "chapters": [
+            {
+              "id": "g7-ch01-ratio-proportional-reasoning",
+              "number": 1,
+              "title": "Chapter 1: Ratio and Proportional Reasoning",
+              "dataFile": "data/questions/g7-glencoe/ch01-ratio-proportional-reasoning.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "1-1",
+                  "title": "Rates",
+                  "page": "1"
+                },
+                {
+                  "code": "1-2",
+                  "title": "Complex Fractions and Unit Rates",
+                  "page": "6"
+                },
+                {
+                  "code": "1-3",
+                  "title": "Convert Unit Rates",
+                  "page": "11"
+                },
+                {
+                  "code": "1-4",
+                  "title": "Proportional and Nonproportional Relationships",
+                  "page": "16"
+                },
+                {
+                  "code": "1-6",
+                  "title": "Solve Proportional Relationships",
+                  "page": "21"
+                },
+                {
+                  "code": "1-7",
+                  "title": "Constant Rate of Change",
+                  "page": "26"
+                },
+                {
+                  "code": "1-8",
+                  "title": "Slope",
+                  "page": "31"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch02-percents",
+              "number": 2,
+              "title": "Chapter 2: Percents",
+              "dataFile": "data/questions/g7-glencoe/ch02-percents.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "2-1",
+                  "title": "Percent of a Number",
+                  "page": "36"
+                },
+                {
+                  "code": "2-2",
+                  "title": "Percent and Estimation",
+                  "page": "41"
+                },
+                {
+                  "code": "2-3",
+                  "title": "The Percent Proportion",
+                  "page": "46"
+                },
+                {
+                  "code": "2-4",
+                  "title": "The Percent Equation",
+                  "page": "51"
+                },
+                {
+                  "code": "2-5",
+                  "title": "Percent of Change",
+                  "page": "56"
+                },
+                {
+                  "code": "2-6",
+                  "title": "Sales Tax, Tips, and Markups",
+                  "page": "61"
+                },
+                {
+                  "code": "2-7",
+                  "title": "Discount",
+                  "page": "66"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch03-integers",
+              "number": 3,
+              "title": "Chapter 3: Integers",
+              "dataFile": "data/questions/g7-glencoe/ch03-integers.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "3-1",
+                  "title": "Integers and Absolute Value",
+                  "page": "71"
+                },
+                {
+                  "code": "3-2",
+                  "title": "Add Integers",
+                  "page": "76"
+                },
+                {
+                  "code": "3-3",
+                  "title": "Subtract Integers",
+                  "page": "81"
+                },
+                {
+                  "code": "3-4",
+                  "title": "Multiply Integers",
+                  "page": "86"
+                },
+                {
+                  "code": "3-5",
+                  "title": "Divide Integers",
+                  "page": "91"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch04-rational-numbers",
+              "number": 4,
+              "title": "Chapter 4: Rational Numbers",
+              "dataFile": "data/questions/g7-glencoe/ch04-rational-numbers.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "4-1",
+                  "title": "Terminating and Repeating Decimals",
+                  "page": "96"
+                },
+                {
+                  "code": "4-2",
+                  "title": "Compare and Order Rational Numbers",
+                  "page": "101"
+                },
+                {
+                  "code": "4-3",
+                  "title": "Add and Subtract Like Fractions",
+                  "page": "106"
+                },
+                {
+                  "code": "4-4",
+                  "title": "Add and Subtract Unlike Fractions",
+                  "page": "111"
+                },
+                {
+                  "code": "4-5",
+                  "title": "Add and Subtract Mixed Numbers",
+                  "page": "116"
+                },
+                {
+                  "code": "4-6",
+                  "title": "Multiply Fractions",
+                  "page": "121"
+                },
+                {
+                  "code": "4-8",
+                  "title": "Divide Fractions",
+                  "page": "126"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch05-expressions",
+              "number": 5,
+              "title": "Chapter 5: Expressions",
+              "dataFile": "data/questions/g7-glencoe/ch05-expressions.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "5-1",
+                  "title": "Algebraic Expressions",
+                  "page": "131"
+                },
+                {
+                  "code": "5-3",
+                  "title": "Properties of Operations",
+                  "page": "136"
+                },
+                {
+                  "code": "5-4",
+                  "title": "The Distributive Property",
+                  "page": "141"
+                },
+                {
+                  "code": "5-5",
+                  "title": "Simplify Algebraic Expressions",
+                  "page": "146"
+                },
+                {
+                  "code": "5-6",
+                  "title": "Add Linear Expressions",
+                  "page": "151"
+                },
+                {
+                  "code": "5-7",
+                  "title": "Subtract Linear Expressions",
+                  "page": "156"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch06-equations-inequalities",
+              "number": 6,
+              "title": "Chapter 6: Equations and Inequalities",
+              "dataFile": "data/questions/g7-glencoe/ch06-equations-inequalities.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "6-1",
+                  "title": "Solve One-Step Addition and Subtraction Equations",
+                  "page": "186"
+                },
+                {
+                  "code": "6-2",
+                  "title": "Multiplication and Division Equations",
+                  "page": "191"
+                },
+                {
+                  "code": "6-3",
+                  "title": "Solve Equations with Rational Coefficients",
+                  "page": "196"
+                },
+                {
+                  "code": "6-4",
+                  "title": "Solve Two-Step Equations",
+                  "page": "201"
+                },
+                {
+                  "code": "6-5",
+                  "title": "More Two-Step Equations",
+                  "page": "206"
+                },
+                {
+                  "code": "6-6",
+                  "title": "Solve Inequalities by Addition or Subtraction",
+                  "page": "211"
+                },
+                {
+                  "code": "6-7",
+                  "title": "Solve Inequalities by Multiplication or Division",
+                  "page": "216"
+                },
+                {
+                  "code": "6-8",
+                  "title": "Solve Two-Step Inequalities",
+                  "page": "221"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch07-geometric-figures",
+              "number": 7,
+              "title": "Chapter 7: Geometric Figures",
+              "dataFile": "data/questions/g7-glencoe/ch07-geometric-figures.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "7-1",
+                  "title": "Classify Angles",
+                  "page": "161"
+                },
+                {
+                  "code": "7-2",
+                  "title": "Complementary and Supplementary Angles",
+                  "page": "166"
+                },
+                {
+                  "code": "7-3",
+                  "title": "Triangles",
+                  "page": "171"
+                },
+                {
+                  "code": "7-4",
+                  "title": "Scale Drawings",
+                  "page": "176"
+                },
+                {
+                  "code": "7-5",
+                  "title": "Draw Three-Dimensional Figures",
+                  "page": "181"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch08-measure-figures",
+              "number": 8,
+              "title": "Chapter 8: Measure Figures",
+              "dataFile": "data/questions/g7-glencoe/ch08-measure-figures.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "8-1",
+                  "title": "Circumference",
+                  "page": "226"
+                },
+                {
+                  "code": "8-2",
+                  "title": "Area of Circles",
+                  "page": "231"
+                },
+                {
+                  "code": "8-3",
+                  "title": "Area of Composite Figures",
+                  "page": "236"
+                },
+                {
+                  "code": "8-4",
+                  "title": "Volume of Prisms",
+                  "page": "241"
+                },
+                {
+                  "code": "8-5",
+                  "title": "Volume of Pyramids",
+                  "page": "246"
+                },
+                {
+                  "code": "8-6",
+                  "title": "Surface Area of Prisms",
+                  "page": "251"
+                },
+                {
+                  "code": "8-7",
+                  "title": "Surface Area of Pyramids",
+                  "page": "256"
+                },
+                {
+                  "code": "8-8",
+                  "title": "Volume and Surface Area of Composite Figures",
+                  "page": "261"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch09-probability",
+              "number": 9,
+              "title": "Chapter 9: Probability",
+              "dataFile": "data/questions/g7-glencoe/ch09-probability.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "9-1",
+                  "title": "Probability of Simple Events",
+                  "page": "266"
+                },
+                {
+                  "code": "9-2",
+                  "title": "Theoretical and Experimental Probability",
+                  "page": "271"
+                },
+                {
+                  "code": "9-3",
+                  "title": "Probability of Compound Events",
+                  "page": "276"
+                },
+                {
+                  "code": "9-4",
+                  "title": "Simulations",
+                  "page": "281"
+                },
+                {
+                  "code": "9-5",
+                  "title": "Fundamental Counting Principle",
+                  "page": "286"
+                },
+                {
+                  "code": "9-6",
+                  "title": "Permutations",
+                  "page": "291"
+                },
+                {
+                  "code": "9-7",
+                  "title": "Independent and Dependent Events",
+                  "page": "296"
+                }
+              ]
+            },
+            {
+              "id": "g7-ch10-statistics",
+              "number": 10,
+              "title": "Chapter 10: Statistics",
+              "dataFile": "data/questions/g7-glencoe/ch10-statistics.json",
+              "questionCount": 20,
+              "lessons": [
+                {
+                  "code": "10-1",
+                  "title": "Make Predictions",
+                  "page": "301"
+                },
+                {
+                  "code": "10-2",
+                  "title": "Unbiased and Biased Samples",
+                  "page": "306"
+                },
+                {
+                  "code": "10-3",
+                  "title": "Misleading Graphs and Statistics",
+                  "page": "311"
+                },
+                {
+                  "code": "10-4",
+                  "title": "Compare Populations",
+                  "page": "316"
+                },
+                {
+                  "code": "10-5",
+                  "title": "Select an Appropriate Display",
+                  "page": "321"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

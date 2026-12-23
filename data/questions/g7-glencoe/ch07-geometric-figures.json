@@ -1,0 +1,356 @@
+{
+  "chapterId": "g7-ch07-geometric-figures",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 7: Geometric Figures",
+  "lessons": [
+    {
+      "code": "7-1",
+      "title": "Classify Angles",
+      "page": "161"
+    },
+    {
+      "code": "7-2",
+      "title": "Complementary and Supplementary Angles",
+      "page": "166"
+    },
+    {
+      "code": "7-3",
+      "title": "Triangles",
+      "page": "171"
+    },
+    {
+      "code": "7-4",
+      "title": "Scale Drawings",
+      "page": "176"
+    },
+    {
+      "code": "7-5",
+      "title": "Draw Three-Dimensional Figures",
+      "page": "181"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch07-geometric-figures.json",
+  "questions": [
+    {
+      "id": "g7-ch07-q01",
+      "prompt": "Two angles are complementary. One angle measures 23\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "67\u00b0",
+        "77\u00b0",
+        "157\u00b0",
+        "23\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 23\u00b0 = 67\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q02",
+      "prompt": "Two angles are complementary. One angle measures 55\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "35\u00b0",
+        "45\u00b0",
+        "125\u00b0",
+        "55\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 55\u00b0 = 35\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q03",
+      "prompt": "Two angles are complementary. One angle measures 45\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "9",
+        "45\u00b0",
+        "55\u00b0",
+        "135\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 45\u00b0 = 45\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q04",
+      "prompt": "Two angles are complementary. One angle measures 74\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "26\u00b0",
+        "74\u00b0",
+        "16\u00b0",
+        "106\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 74\u00b0 = 16\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q05",
+      "prompt": "Two angles are complementary. One angle measures 65\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "35\u00b0",
+        "115\u00b0",
+        "25\u00b0",
+        "65\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 65\u00b0 = 25\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q06",
+      "prompt": "Two angles are complementary. One angle measures 30\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "60\u00b0",
+        "30\u00b0",
+        "150\u00b0",
+        "70\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 30\u00b0 = 60\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q07",
+      "prompt": "Two angles are complementary. One angle measures 62\u00b0. What is the measure of the other angle?",
+      "choices": [
+        "62\u00b0",
+        "38\u00b0",
+        "28\u00b0",
+        "118\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Complementary angles add up to 90\u00b0.",
+      "solutionSteps": [
+        "90\u00b0 - 62\u00b0 = 28\u00b0."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch07-q08",
+      "prompt": "Two angles are supplementary. One angle measures 42\u00b0. What is the other angle?",
+      "choices": [
+        "153\u00b0",
+        "42\u00b0",
+        "138\u00b0",
+        "48\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 42\u00b0 = 138\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q09",
+      "prompt": "Two angles are supplementary. One angle measures 59\u00b0. What is the other angle?",
+      "choices": [
+        "136\u00b0",
+        "121\u00b0",
+        "31\u00b0",
+        "59\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 59\u00b0 = 121\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q10",
+      "prompt": "Two angles are supplementary. One angle measures 45\u00b0. What is the other angle?",
+      "choices": [
+        "45\u00b0",
+        "9",
+        "150\u00b0",
+        "135\u00b0"
+      ],
+      "correctIndex": 3,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 45\u00b0 = 135\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q11",
+      "prompt": "Two angles are supplementary. One angle measures 103\u00b0. What is the other angle?",
+      "choices": [
+        "103\u00b0",
+        "77\u00b0",
+        "92\u00b0",
+        "13\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 103\u00b0 = 77\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q12",
+      "prompt": "Two angles are supplementary. One angle measures 95\u00b0. What is the other angle?",
+      "choices": [
+        "5\u00b0",
+        "100\u00b0",
+        "85\u00b0",
+        "95\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 95\u00b0 = 85\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q13",
+      "prompt": "Two angles are supplementary. One angle measures 76\u00b0. What is the other angle?",
+      "choices": [
+        "104\u00b0",
+        "14\u00b0",
+        "119\u00b0",
+        "76\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 76\u00b0 = 104\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q14",
+      "prompt": "Two angles are supplementary. One angle measures 92\u00b0. What is the other angle?",
+      "choices": [
+        "103\u00b0",
+        "2\u00b0",
+        "88\u00b0",
+        "92\u00b0"
+      ],
+      "correctIndex": 2,
+      "hint": "Supplementary angles add up to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - 92\u00b0 = 88\u00b0."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch07-q15",
+      "prompt": "A triangle has angles 57\u00b0 and 66\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "33\u00b0",
+        "57\u00b0",
+        "123\u00b0",
+        "67\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (57\u00b0 + 66\u00b0) = 57\u00b0."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q16",
+      "prompt": "A triangle has angles 70\u00b0 and 64\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "56\u00b0",
+        "46\u00b0",
+        "44\u00b0",
+        "134\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (70\u00b0 + 64\u00b0) = 46\u00b0."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q17",
+      "prompt": "A triangle has angles 52\u00b0 and 68\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "120\u00b0",
+        "60\u00b0",
+        "30\u00b0",
+        "70\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (52\u00b0 + 68\u00b0) = 60\u00b0."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q18",
+      "prompt": "A triangle has angles 56\u00b0 and 65\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "59\u00b0",
+        "31\u00b0",
+        "69\u00b0",
+        "121\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (56\u00b0 + 65\u00b0) = 59\u00b0."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q19",
+      "prompt": "A triangle has angles 41\u00b0 and 42\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "97\u00b0",
+        "107\u00b0",
+        "-7\u00b0",
+        "83\u00b0"
+      ],
+      "correctIndex": 0,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (41\u00b0 + 42\u00b0) = 97\u00b0."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch07-q20",
+      "prompt": "A triangle has angles 55\u00b0 and 58\u00b0. What is the measure of the third angle?",
+      "choices": [
+        "113\u00b0",
+        "67\u00b0",
+        "77\u00b0",
+        "23\u00b0"
+      ],
+      "correctIndex": 1,
+      "hint": "The interior angles of a triangle sum to 180\u00b0.",
+      "solutionSteps": [
+        "180\u00b0 - (55\u00b0 + 58\u00b0) = 67\u00b0."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "chapterId": "g7-ch03-integers",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 3: Integers",
+  "lessons": [
+    {
+      "code": "3-1",
+      "title": "Integers and Absolute Value",
+      "page": "71"
+    },
+    {
+      "code": "3-2",
+      "title": "Add Integers",
+      "page": "76"
+    },
+    {
+      "code": "3-3",
+      "title": "Subtract Integers",
+      "page": "81"
+    },
+    {
+      "code": "3-4",
+      "title": "Multiply Integers",
+      "page": "86"
+    },
+    {
+      "code": "3-5",
+      "title": "Divide Integers",
+      "page": "91"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch03-integers.json",
+  "questions": [
+    {
+      "id": "g7-ch03-q01",
+      "prompt": "Evaluate: -4 + (12)",
+      "choices": [
+        "-8",
+        "16",
+        "-16",
+        "8"
+      ],
+      "correctIndex": 3,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-4 + (12) = 8."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q02",
+      "prompt": "Evaluate: -6 + (8)",
+      "choices": [
+        "14",
+        "2",
+        "-14",
+        "-2"
+      ],
+      "correctIndex": 1,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-6 + (8) = 2."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q03",
+      "prompt": "Evaluate: -10 + (-10)",
+      "choices": [
+        "9",
+        "20",
+        "-20",
+        "0"
+      ],
+      "correctIndex": 2,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-10 + (-10) = -20."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q04",
+      "prompt": "Evaluate: -14 + (15)",
+      "choices": [
+        "1",
+        "29",
+        "-1",
+        "-29"
+      ],
+      "correctIndex": 0,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-14 + (15) = 1."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q05",
+      "prompt": "Evaluate: -3 + (-3)",
+      "choices": [
+        "9",
+        "0",
+        "-6",
+        "6"
+      ],
+      "correctIndex": 2,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-3 + (-3) = -6."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q06",
+      "prompt": "Evaluate: -18 + (-11)",
+      "choices": [
+        "29",
+        "-7",
+        "9",
+        "-29"
+      ],
+      "correctIndex": 3,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-18 + (-11) = -29."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q07",
+      "prompt": "Evaluate: -14 + (-4)",
+      "choices": [
+        "-10",
+        "18",
+        "-18",
+        "9"
+      ],
+      "correctIndex": 2,
+      "hint": "Think of movement on the number line.",
+      "solutionSteps": [
+        "-14 + (-4) = -18."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch03-q08",
+      "prompt": "Evaluate: -7 - (10)",
+      "choices": [
+        "17",
+        "-17",
+        "9",
+        "3"
+      ],
+      "correctIndex": 1,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-7 - (10) = -7 + (-10) = -17."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q09",
+      "prompt": "Evaluate: -9 - (12)",
+      "choices": [
+        "21",
+        "-21",
+        "3",
+        "9"
+      ],
+      "correctIndex": 1,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-9 - (12) = -9 + (-12) = -21."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q10",
+      "prompt": "Evaluate: -16 - (-1)",
+      "choices": [
+        "-15",
+        "9",
+        "-17",
+        "15"
+      ],
+      "correctIndex": 0,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-16 - (-1) = -16 + (1) = -15."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q11",
+      "prompt": "Evaluate: -4 - (-11)",
+      "choices": [
+        "-15",
+        "7",
+        "9",
+        "-7"
+      ],
+      "correctIndex": 1,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-4 - (-11) = -4 + (11) = 7."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q12",
+      "prompt": "Evaluate: -5 - (12)",
+      "choices": [
+        "-17",
+        "9",
+        "17",
+        "7"
+      ],
+      "correctIndex": 0,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-5 - (12) = -5 + (-12) = -17."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q13",
+      "prompt": "Evaluate: -5 - (-1)",
+      "choices": [
+        "-4",
+        "4",
+        "-6",
+        "9"
+      ],
+      "correctIndex": 0,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-5 - (-1) = -5 + (1) = -4."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q14",
+      "prompt": "Evaluate: -7 - (-2)",
+      "choices": [
+        "-9",
+        "9",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 3,
+      "hint": "Subtracting an integer is the same as adding its opposite.",
+      "solutionSteps": [
+        "-7 - (-2) = -7 + (2) = -5."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch03-q15",
+      "prompt": "Evaluate: (-6) \u00d7 (-2)",
+      "choices": [
+        "-12",
+        "-8",
+        "12",
+        "6"
+      ],
+      "correctIndex": 2,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(-6) \u00d7 (-2) = 12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q16",
+      "prompt": "Evaluate: (-3) \u00d7 (-7)",
+      "choices": [
+        "-21",
+        "18",
+        "-10",
+        "21"
+      ],
+      "correctIndex": 3,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(-3) \u00d7 (-7) = 21."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q17",
+      "prompt": "Evaluate: (5) \u00d7 (-3)",
+      "choices": [
+        "-15",
+        "2",
+        "15",
+        "-10"
+      ],
+      "correctIndex": 0,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(5) \u00d7 (-3) = -15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q18",
+      "prompt": "Evaluate: (-4) \u00d7 (3)",
+      "choices": [
+        "-12",
+        "-1",
+        "12",
+        "-16"
+      ],
+      "correctIndex": 0,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(-4) \u00d7 (3) = -12."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q19",
+      "prompt": "Evaluate: (-4) \u00d7 (-7)",
+      "choices": [
+        "28",
+        "-11",
+        "24",
+        "-28"
+      ],
+      "correctIndex": 0,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(-4) \u00d7 (-7) = 28."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch03-q20",
+      "prompt": "Evaluate: (4) \u00d7 (3)",
+      "choices": [
+        "16",
+        "-12",
+        "7",
+        "12"
+      ],
+      "correctIndex": 3,
+      "hint": "Same signs give positive; different signs give negative.",
+      "solutionSteps": [
+        "(4) \u00d7 (3) = 12."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

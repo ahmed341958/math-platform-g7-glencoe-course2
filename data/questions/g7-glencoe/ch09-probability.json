@@ -1,0 +1,366 @@
+{
+  "chapterId": "g7-ch09-probability",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 9: Probability",
+  "lessons": [
+    {
+      "code": "9-1",
+      "title": "Probability of Simple Events",
+      "page": "266"
+    },
+    {
+      "code": "9-2",
+      "title": "Theoretical and Experimental Probability",
+      "page": "271"
+    },
+    {
+      "code": "9-3",
+      "title": "Probability of Compound Events",
+      "page": "276"
+    },
+    {
+      "code": "9-4",
+      "title": "Simulations",
+      "page": "281"
+    },
+    {
+      "code": "9-5",
+      "title": "Fundamental Counting Principle",
+      "page": "286"
+    },
+    {
+      "code": "9-6",
+      "title": "Permutations",
+      "page": "291"
+    },
+    {
+      "code": "9-7",
+      "title": "Independent and Dependent Events",
+      "page": "296"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch09-probability.json",
+  "questions": [
+    {
+      "id": "g7-ch09-q01",
+      "prompt": "A bag has 12 equally likely marbles, and 2 are green. What is P(green)?",
+      "choices": [
+        "1/12",
+        "2/14",
+        "10/12",
+        "2/12"
+      ],
+      "correctIndex": 3,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 2/12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q02",
+      "prompt": "A bag has 6 equally likely marbles, and 2 are green. What is P(green)?",
+      "choices": [
+        "2/6",
+        "1/6",
+        "2/8",
+        "4/6"
+      ],
+      "correctIndex": 0,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 2/6."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q03",
+      "prompt": "A bag has 6 equally likely marbles, and 3 are green. What is P(green)?",
+      "choices": [
+        "3/6",
+        "1/6",
+        "9",
+        "3/8"
+      ],
+      "correctIndex": 0,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 3/6."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q04",
+      "prompt": "A bag has 10 equally likely marbles, and 4 are green. What is P(green)?",
+      "choices": [
+        "1/10",
+        "6/10",
+        "4/10",
+        "4/12"
+      ],
+      "correctIndex": 2,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 4/10."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q05",
+      "prompt": "A bag has 10 equally likely marbles, and 5 are green. What is P(green)?",
+      "choices": [
+        "5/10",
+        "5/12",
+        "9",
+        "1/10"
+      ],
+      "correctIndex": 0,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 5/10."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q06",
+      "prompt": "A bag has 12 equally likely marbles, and 5 are green. What is P(green)?",
+      "choices": [
+        "7/12",
+        "5/14",
+        "5/12",
+        "1/12"
+      ],
+      "correctIndex": 2,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 5/12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q07",
+      "prompt": "A bag has 10 equally likely marbles, and 2 are green. What is P(green)?",
+      "choices": [
+        "1/10",
+        "2/12",
+        "2/10",
+        "8/10"
+      ],
+      "correctIndex": 2,
+      "hint": "P(event) = favorable outcomes \u00f7 total outcomes.",
+      "solutionSteps": [
+        "P(green) = 2/10."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch09-q08",
+      "prompt": "A menu has 5 main dishes and 4 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "20",
+        "19",
+        "22",
+        "9"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "5 \u00d7 4 = 20 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q09",
+      "prompt": "A menu has 4 main dishes and 5 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "9",
+        "19",
+        "20",
+        "22"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "4 \u00d7 5 = 20 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q10",
+      "prompt": "A menu has 5 main dishes and 5 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "25",
+        "10",
+        "24",
+        "27"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "5 \u00d7 5 = 25 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q11",
+      "prompt": "A menu has 2 main dishes and 6 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "14",
+        "12",
+        "11",
+        "8"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "2 \u00d7 6 = 12 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q12",
+      "prompt": "A menu has 2 main dishes and 3 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "5",
+        "6",
+        "9",
+        "8"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "2 \u00d7 3 = 6 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q13",
+      "prompt": "A menu has 4 main dishes and 3 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "12",
+        "14",
+        "7",
+        "11"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "4 \u00d7 3 = 12 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q14",
+      "prompt": "A menu has 3 main dishes and 6 drinks. Using the Fundamental Counting Principle, how many meal combinations are possible?",
+      "choices": [
+        "20",
+        "9",
+        "18",
+        "17"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply the number of choices for each step.",
+      "solutionSteps": [
+        "3 \u00d7 6 = 18 combinations."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch09-q15",
+      "prompt": "In how many different orders can 4 books be arranged on a shelf?",
+      "choices": [
+        "24",
+        "12",
+        "9",
+        "16"
+      ],
+      "correctIndex": 0,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "4! = 24."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q16",
+      "prompt": "In how many different orders can 4 books be arranged on a shelf?",
+      "choices": [
+        "12",
+        "9",
+        "24",
+        "16"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "4! = 24."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q17",
+      "prompt": "In how many different orders can 5 books be arranged on a shelf?",
+      "choices": [
+        "120",
+        "60",
+        "20",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "5! = 120."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q18",
+      "prompt": "In how many different orders can 5 books be arranged on a shelf?",
+      "choices": [
+        "60",
+        "25",
+        "120",
+        "20"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "5! = 120."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q19",
+      "prompt": "In how many different orders can 3 books be arranged on a shelf?",
+      "choices": [
+        "9",
+        "3",
+        "6",
+        "18"
+      ],
+      "correctIndex": 2,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "3! = 6."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch09-q20",
+      "prompt": "In how many different orders can 5 books be arranged on a shelf?",
+      "choices": [
+        "60",
+        "25",
+        "20",
+        "120"
+      ],
+      "correctIndex": 3,
+      "hint": "Compute n! (factorial).",
+      "solutionSteps": [
+        "5! = 120."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

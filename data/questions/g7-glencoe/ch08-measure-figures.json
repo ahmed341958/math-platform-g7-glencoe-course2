@@ -1,0 +1,371 @@
+{
+  "chapterId": "g7-ch08-measure-figures",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 8: Measure Figures",
+  "lessons": [
+    {
+      "code": "8-1",
+      "title": "Circumference",
+      "page": "226"
+    },
+    {
+      "code": "8-2",
+      "title": "Area of Circles",
+      "page": "231"
+    },
+    {
+      "code": "8-3",
+      "title": "Area of Composite Figures",
+      "page": "236"
+    },
+    {
+      "code": "8-4",
+      "title": "Volume of Prisms",
+      "page": "241"
+    },
+    {
+      "code": "8-5",
+      "title": "Volume of Pyramids",
+      "page": "246"
+    },
+    {
+      "code": "8-6",
+      "title": "Surface Area of Prisms",
+      "page": "251"
+    },
+    {
+      "code": "8-7",
+      "title": "Surface Area of Pyramids",
+      "page": "256"
+    },
+    {
+      "code": "8-8",
+      "title": "Volume and Surface Area of Composite Figures",
+      "page": "261"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch08-measure-figures.json",
+  "questions": [
+    {
+      "id": "g7-ch08-q01",
+      "prompt": "Find the circumference of a circle with radius 4 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "50.24 cm",
+        "25.12 cm",
+        "31.4 cm",
+        "12.56 cm"
+      ],
+      "correctIndex": 1,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 4 = 25.12 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q02",
+      "prompt": "Find the circumference of a circle with radius 4 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "12.56 cm",
+        "31.4 cm",
+        "50.24 cm",
+        "25.12 cm"
+      ],
+      "correctIndex": 3,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 4 = 25.12 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q03",
+      "prompt": "Find the circumference of a circle with radius 4 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "50.24 cm",
+        "12.56 cm",
+        "25.12 cm",
+        "31.4 cm"
+      ],
+      "correctIndex": 2,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 4 = 25.12 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q04",
+      "prompt": "Find the circumference of a circle with radius 10 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "31.4 cm",
+        "69.08 cm",
+        "62.8 cm",
+        "314.0 cm"
+      ],
+      "correctIndex": 2,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 10 = 62.8 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q05",
+      "prompt": "Find the circumference of a circle with radius 7 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "50.24 cm",
+        "153.86 cm",
+        "21.98 cm",
+        "43.96 cm"
+      ],
+      "correctIndex": 3,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 7 = 43.96 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q06",
+      "prompt": "Find the circumference of a circle with radius 9 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "28.26 cm",
+        "254.34 cm",
+        "56.52 cm",
+        "62.8 cm"
+      ],
+      "correctIndex": 2,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 9 = 56.52 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q07",
+      "prompt": "Find the circumference of a circle with radius 9 cm. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "56.52 cm",
+        "254.34 cm",
+        "62.8 cm",
+        "28.26 cm"
+      ],
+      "correctIndex": 0,
+      "hint": "Use C = 2\u03c0r.",
+      "solutionSteps": [
+        "C = 2 \u00d7 3.14 \u00d7 9 = 56.52 cm."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch08-q08",
+      "prompt": "Find the area of a circle with radius 7 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "76.93 m\u00b2",
+        "21.98 m\u00b2",
+        "43.96 m\u00b2",
+        "153.86 m\u00b2"
+      ],
+      "correctIndex": 3,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 7\u00b2 = 153.86 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q09",
+      "prompt": "Find the area of a circle with radius 7 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "43.96 m\u00b2",
+        "153.86 m\u00b2",
+        "76.93 m\u00b2",
+        "21.98 m\u00b2"
+      ],
+      "correctIndex": 1,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 7\u00b2 = 153.86 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q10",
+      "prompt": "Find the area of a circle with radius 2 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "18",
+        "6.28 m\u00b2",
+        "9",
+        "12.56 m\u00b2"
+      ],
+      "correctIndex": 3,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 2\u00b2 = 12.56 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q11",
+      "prompt": "Find the area of a circle with radius 5 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "78.5 m\u00b2",
+        "31.4 m\u00b2",
+        "15.7 m\u00b2",
+        "39.25 m\u00b2"
+      ],
+      "correctIndex": 0,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 5\u00b2 = 78.5 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q12",
+      "prompt": "Find the area of a circle with radius 8 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "200.96 m\u00b2",
+        "100.48 m\u00b2",
+        "25.12 m\u00b2",
+        "50.24 m\u00b2"
+      ],
+      "correctIndex": 0,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 8\u00b2 = 200.96 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q13",
+      "prompt": "Find the area of a circle with radius 8 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "50.24 m\u00b2",
+        "100.48 m\u00b2",
+        "25.12 m\u00b2",
+        "200.96 m\u00b2"
+      ],
+      "correctIndex": 3,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 8\u00b2 = 200.96 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q14",
+      "prompt": "Find the area of a circle with radius 4 m. (Use \u03c0 \u2248 3.14)",
+      "choices": [
+        "25.12 m\u00b2",
+        "50.24 m\u00b2",
+        "9",
+        "12.56 m\u00b2"
+      ],
+      "correctIndex": 1,
+      "hint": "Use A = \u03c0r\u00b2.",
+      "solutionSteps": [
+        "A = 3.14 \u00d7 4\u00b2 = 50.24 m\u00b2."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch08-q15",
+      "prompt": "Find the volume of a rectangular prism measuring 5 cm \u00d7 5 cm \u00d7 6 cm.",
+      "choices": [
+        "25 cm\u00b3",
+        "155 cm\u00b3",
+        "150 cm\u00b3",
+        "170 cm\u00b3"
+      ],
+      "correctIndex": 2,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 5 \u00d7 5 \u00d7 6 = 150 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q16",
+      "prompt": "Find the volume of a rectangular prism measuring 6 cm \u00d7 4 cm \u00d7 4 cm.",
+      "choices": [
+        "96 cm\u00b3",
+        "102 cm\u00b3",
+        "24 cm\u00b3",
+        "128 cm\u00b3"
+      ],
+      "correctIndex": 0,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 6 \u00d7 4 \u00d7 4 = 96 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q17",
+      "prompt": "Find the volume of a rectangular prism measuring 4 cm \u00d7 6 cm \u00d7 5 cm.",
+      "choices": [
+        "24 cm\u00b3",
+        "120 cm\u00b3",
+        "124 cm\u00b3",
+        "148 cm\u00b3"
+      ],
+      "correctIndex": 1,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 4 \u00d7 6 \u00d7 5 = 120 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q18",
+      "prompt": "Find the volume of a rectangular prism measuring 8 cm \u00d7 3 cm \u00d7 3 cm.",
+      "choices": [
+        "114 cm\u00b3",
+        "80 cm\u00b3",
+        "72 cm\u00b3",
+        "24 cm\u00b3"
+      ],
+      "correctIndex": 2,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 8 \u00d7 3 \u00d7 3 = 72 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q19",
+      "prompt": "Find the volume of a rectangular prism measuring 3 cm \u00d7 6 cm \u00d7 5 cm.",
+      "choices": [
+        "93 cm\u00b3",
+        "90 cm\u00b3",
+        "126 cm\u00b3",
+        "18 cm\u00b3"
+      ],
+      "correctIndex": 1,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 3 \u00d7 6 \u00d7 5 = 90 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch08-q20",
+      "prompt": "Find the volume of a rectangular prism measuring 3 cm \u00d7 5 cm \u00d7 3 cm.",
+      "choices": [
+        "48 cm\u00b3",
+        "45 cm\u00b3",
+        "15 cm\u00b3",
+        "78 cm\u00b3"
+      ],
+      "correctIndex": 1,
+      "hint": "Use V = l \u00d7 w \u00d7 h.",
+      "solutionSteps": [
+        "V = 3 \u00d7 5 \u00d7 3 = 45 cm\u00b3."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

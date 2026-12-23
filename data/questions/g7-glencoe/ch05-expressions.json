@@ -1,0 +1,361 @@
+{
+  "chapterId": "g7-ch05-expressions",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 5: Expressions",
+  "lessons": [
+    {
+      "code": "5-1",
+      "title": "Algebraic Expressions",
+      "page": "131"
+    },
+    {
+      "code": "5-3",
+      "title": "Properties of Operations",
+      "page": "136"
+    },
+    {
+      "code": "5-4",
+      "title": "The Distributive Property",
+      "page": "141"
+    },
+    {
+      "code": "5-5",
+      "title": "Simplify Algebraic Expressions",
+      "page": "146"
+    },
+    {
+      "code": "5-6",
+      "title": "Add Linear Expressions",
+      "page": "151"
+    },
+    {
+      "code": "5-7",
+      "title": "Subtract Linear Expressions",
+      "page": "156"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch05-expressions.json",
+  "questions": [
+    {
+      "id": "g7-ch05-q01",
+      "prompt": "Evaluate 3x + 5 when x = 4.",
+      "choices": [
+        "20",
+        "7",
+        "17",
+        "27"
+      ],
+      "correctIndex": 2,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "3(4) + 5 = 12 + 5 = 17."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q02",
+      "prompt": "Evaluate 3x + 1 when x = 4.",
+      "choices": [
+        "11",
+        "16",
+        "13",
+        "15"
+      ],
+      "correctIndex": 2,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "3(4) + 1 = 12 + 1 = 13."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q03",
+      "prompt": "Evaluate 3x + 4 when x = 4.",
+      "choices": [
+        "19",
+        "24",
+        "8",
+        "16"
+      ],
+      "correctIndex": 3,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "3(4) + 4 = 12 + 4 = 16."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q04",
+      "prompt": "Evaluate 2x + 1 when x = 6.",
+      "choices": [
+        "13",
+        "15",
+        "11",
+        "14"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "2(6) + 1 = 12 + 1 = 13."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q05",
+      "prompt": "Evaluate 4x + 4 when x = 4.",
+      "choices": [
+        "20",
+        "12",
+        "32",
+        "24"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "4(4) + 4 = 16 + 4 = 20."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q06",
+      "prompt": "Evaluate 2x + 5 when x = 2.",
+      "choices": [
+        "9",
+        "-1",
+        "14",
+        "11"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "2(2) + 5 = 4 + 5 = 9."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q07",
+      "prompt": "Evaluate 3x + 8 when x = 6.",
+      "choices": [
+        "26",
+        "10",
+        "42",
+        "29"
+      ],
+      "correctIndex": 0,
+      "hint": "Substitute x and follow order of operations.",
+      "solutionSteps": [
+        "3(6) + 8 = 18 + 8 = 26."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch05-q08",
+      "prompt": "Use the Distributive Property to expand: 6(x + 7)",
+      "choices": [
+        "7x + 42",
+        "x + 42",
+        "6x + 42",
+        "6x + 7"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "6\u00b7x + 6\u00b77 = 6x + 42."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q09",
+      "prompt": "Use the Distributive Property to expand: 4(x + 9)",
+      "choices": [
+        "5x + 36",
+        "x + 36",
+        "4x + 9",
+        "4x + 36"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "4\u00b7x + 4\u00b79 = 4x + 36."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q10",
+      "prompt": "Use the Distributive Property to expand: 6(x + 8)",
+      "choices": [
+        "x + 48",
+        "6x + 48",
+        "7x + 48",
+        "6x + 8"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "6\u00b7x + 6\u00b78 = 6x + 48."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q11",
+      "prompt": "Use the Distributive Property to expand: 4(x + 1)",
+      "choices": [
+        "4x + 1",
+        "5x + 4",
+        "x + 4",
+        "4x + 4"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "4\u00b7x + 4\u00b71 = 4x + 4."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q12",
+      "prompt": "Use the Distributive Property to expand: 3(x + 7)",
+      "choices": [
+        "x + 21",
+        "3x + 21",
+        "4x + 21",
+        "3x + 7"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "3\u00b7x + 3\u00b77 = 3x + 21."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q13",
+      "prompt": "Use the Distributive Property to expand: 2(x + 7)",
+      "choices": [
+        "2x + 7",
+        "x + 14",
+        "2x + 14",
+        "3x + 14"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "2\u00b7x + 2\u00b77 = 2x + 14."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q14",
+      "prompt": "Use the Distributive Property to expand: 4(x + 2)",
+      "choices": [
+        "x + 8",
+        "5x + 8",
+        "4x + 2",
+        "4x + 8"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply both terms inside the parentheses.",
+      "solutionSteps": [
+        "4\u00b7x + 4\u00b72 = 4x + 8."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch05-q15",
+      "prompt": "Simplify: (5x + 6) + (3x + 3)",
+      "choices": [
+        "8x + 9",
+        "8x + 3",
+        "8x + 18",
+        "15x + 9"
+      ],
+      "correctIndex": 0,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(5+3)x + (6+3) = 8x + 9."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q16",
+      "prompt": "Simplify: (7x + 5) + (5x + 1)",
+      "choices": [
+        "12x + 5",
+        "12x + 4",
+        "12x + 6",
+        "35x + 6"
+      ],
+      "correctIndex": 2,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(7+5)x + (5+1) = 12x + 6."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q17",
+      "prompt": "Simplify: (3x + 4) + (5x + 5)",
+      "choices": [
+        "8x + 20",
+        "8x + 9",
+        "8x + 1",
+        "15x + 9"
+      ],
+      "correctIndex": 1,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(3+5)x + (4+5) = 8x + 9."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q18",
+      "prompt": "Simplify: (6x + 6) + (3x + 2)",
+      "choices": [
+        "9x + 12",
+        "9x + 8",
+        "9x + 4",
+        "18x + 8"
+      ],
+      "correctIndex": 1,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(6+3)x + (6+2) = 9x + 8."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q19",
+      "prompt": "Simplify: (5x + 1) + (3x + 6)",
+      "choices": [
+        "15x + 7",
+        "8x + 6",
+        "8x + 5",
+        "8x + 7"
+      ],
+      "correctIndex": 3,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(5+3)x + (1+6) = 8x + 7."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch05-q20",
+      "prompt": "Simplify: (4x + 9) + (3x + 2)",
+      "choices": [
+        "7x + 7",
+        "7x + 18",
+        "12x + 11",
+        "7x + 11"
+      ],
+      "correctIndex": 3,
+      "hint": "Combine like terms.",
+      "solutionSteps": [
+        "(4+3)x + (9+2) = 7x + 11."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

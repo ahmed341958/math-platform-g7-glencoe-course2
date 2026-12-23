@@ -1,0 +1,356 @@
+{
+  "chapterId": "g7-ch10-statistics",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 10: Statistics",
+  "lessons": [
+    {
+      "code": "10-1",
+      "title": "Make Predictions",
+      "page": "301"
+    },
+    {
+      "code": "10-2",
+      "title": "Unbiased and Biased Samples",
+      "page": "306"
+    },
+    {
+      "code": "10-3",
+      "title": "Misleading Graphs and Statistics",
+      "page": "311"
+    },
+    {
+      "code": "10-4",
+      "title": "Compare Populations",
+      "page": "316"
+    },
+    {
+      "code": "10-5",
+      "title": "Select an Appropriate Display",
+      "page": "321"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch10-statistics.json",
+  "questions": [
+    {
+      "id": "g7-ch10-q01",
+      "prompt": "Find the median of the data set: 7, 11, 18, 24, 24",
+      "choices": [
+        "7",
+        "24",
+        "18",
+        "16.8"
+      ],
+      "correctIndex": 2,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [7, 11, 18, 24, 24] \u2192 median is 18."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q02",
+      "prompt": "Find the median of the data set: 9, 14, 16, 22, 24",
+      "choices": [
+        "16",
+        "9",
+        "17.0",
+        "24"
+      ],
+      "correctIndex": 0,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [9, 14, 16, 22, 24] \u2192 median is 16."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q03",
+      "prompt": "Find the median of the data set: 7, 14, 16, 19, 21",
+      "choices": [
+        "16",
+        "7",
+        "15.4",
+        "21"
+      ],
+      "correctIndex": 0,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [7, 14, 16, 19, 21] \u2192 median is 16."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q04",
+      "prompt": "Find the median of the data set: 6, 13, 13, 21, 22",
+      "choices": [
+        "22",
+        "13",
+        "6",
+        "15.0"
+      ],
+      "correctIndex": 1,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [6, 13, 13, 21, 22] \u2192 median is 13."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q05",
+      "prompt": "Find the median of the data set: 9, 12, 15, 15, 15",
+      "choices": [
+        "18",
+        "15",
+        "9",
+        "13.2"
+      ],
+      "correctIndex": 1,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [9, 12, 15, 15, 15] \u2192 median is 15."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q06",
+      "prompt": "Find the median of the data set: 6, 11, 12, 24, 26",
+      "choices": [
+        "15.8",
+        "6",
+        "12",
+        "26"
+      ],
+      "correctIndex": 2,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [6, 11, 12, 24, 26] \u2192 median is 12."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q07",
+      "prompt": "Find the median of the data set: 9, 10, 11, 13, 22",
+      "choices": [
+        "22",
+        "13.0",
+        "11",
+        "9"
+      ],
+      "correctIndex": 2,
+      "hint": "Order the numbers and pick the middle value.",
+      "solutionSteps": [
+        "Ordered: [9, 10, 11, 13, 22] \u2192 median is 11."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch10-q08",
+      "prompt": "Find the range of: 6, 8, 10, 16, 22",
+      "choices": [
+        "10",
+        "22",
+        "16",
+        "6"
+      ],
+      "correctIndex": 2,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "22 - 6 = 16."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q09",
+      "prompt": "Find the range of: 10, 13, 19, 21, 23",
+      "choices": [
+        "19",
+        "13",
+        "10",
+        "23"
+      ],
+      "correctIndex": 1,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "23 - 10 = 13."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q10",
+      "prompt": "Find the range of: 7, 8, 9, 12, 18",
+      "choices": [
+        "11",
+        "18",
+        "7",
+        "9"
+      ],
+      "correctIndex": 0,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "18 - 7 = 11."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q11",
+      "prompt": "Find the range of: 10, 15, 16, 16, 24",
+      "choices": [
+        "14",
+        "24",
+        "16",
+        "10"
+      ],
+      "correctIndex": 0,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "24 - 10 = 14."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q12",
+      "prompt": "Find the range of: 11, 13, 15, 22, 25",
+      "choices": [
+        "14",
+        "15",
+        "11",
+        "25"
+      ],
+      "correctIndex": 0,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "25 - 11 = 14."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q13",
+      "prompt": "Find the range of: 16, 17, 19, 22, 26",
+      "choices": [
+        "19",
+        "26",
+        "10",
+        "16"
+      ],
+      "correctIndex": 2,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "26 - 16 = 10."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q14",
+      "prompt": "Find the range of: 12, 17, 23, 24, 26",
+      "choices": [
+        "23",
+        "26",
+        "12",
+        "14"
+      ],
+      "correctIndex": 3,
+      "hint": "Range = maximum \u2212 minimum.",
+      "solutionSteps": [
+        "26 - 12 = 14."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch10-q15",
+      "prompt": "Find the mean of: 6, 10, 20, 23, 25",
+      "choices": [
+        "20",
+        "15.8",
+        "18.3",
+        "16.8"
+      ],
+      "correctIndex": 3,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 84 \u2192 84 \u00f7 5 = 16.8."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q16",
+      "prompt": "Find the mean of: 9, 13, 17, 20, 23",
+      "choices": [
+        "16.4",
+        "15.4",
+        "17.9",
+        "17"
+      ],
+      "correctIndex": 0,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 82 \u2192 82 \u00f7 5 = 16.4."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q17",
+      "prompt": "Find the mean of: 12, 15, 16, 16, 22",
+      "choices": [
+        "15.2",
+        "16.2",
+        "16",
+        "17.7"
+      ],
+      "correctIndex": 1,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 81 \u2192 81 \u00f7 5 = 16.2."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q18",
+      "prompt": "Find the mean of: 10, 18, 21, 25, 25",
+      "choices": [
+        "18.8",
+        "21",
+        "21.3",
+        "19.8"
+      ],
+      "correctIndex": 3,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 99 \u2192 99 \u00f7 5 = 19.8."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q19",
+      "prompt": "Find the mean of: 13, 14, 18, 19, 25",
+      "choices": [
+        "18",
+        "19.3",
+        "17.8",
+        "16.8"
+      ],
+      "correctIndex": 2,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 89 \u2192 89 \u00f7 5 = 17.8."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch10-q20",
+      "prompt": "Find the mean of: 6, 9, 12, 18, 22",
+      "choices": [
+        "12",
+        "13.4",
+        "12.4",
+        "14.9"
+      ],
+      "correctIndex": 1,
+      "hint": "Add all 5 values and divide by 5.",
+      "solutionSteps": [
+        "Sum = 67 \u2192 67 \u00f7 5 = 13.4."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

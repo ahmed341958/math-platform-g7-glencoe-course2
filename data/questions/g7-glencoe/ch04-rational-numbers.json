@@ -1,0 +1,366 @@
+{
+  "chapterId": "g7-ch04-rational-numbers",
+  "grade": 7,
+  "course": "Glencoe Math Course 2",
+  "title": "Chapter 4: Rational Numbers",
+  "lessons": [
+    {
+      "code": "4-1",
+      "title": "Terminating and Repeating Decimals",
+      "page": "96"
+    },
+    {
+      "code": "4-2",
+      "title": "Compare and Order Rational Numbers",
+      "page": "101"
+    },
+    {
+      "code": "4-3",
+      "title": "Add and Subtract Like Fractions",
+      "page": "106"
+    },
+    {
+      "code": "4-4",
+      "title": "Add and Subtract Unlike Fractions",
+      "page": "111"
+    },
+    {
+      "code": "4-5",
+      "title": "Add and Subtract Mixed Numbers",
+      "page": "116"
+    },
+    {
+      "code": "4-6",
+      "title": "Multiply Fractions",
+      "page": "121"
+    },
+    {
+      "code": "4-8",
+      "title": "Divide Fractions",
+      "page": "126"
+    }
+  ],
+  "dataFile": "data/questions/g7-glencoe/ch04-rational-numbers.json",
+  "questions": [
+    {
+      "id": "g7-ch04-q01",
+      "prompt": "Write 3/4 as a decimal.",
+      "choices": [
+        "0.85",
+        "1.33",
+        "0.8",
+        "0.75"
+      ],
+      "correctIndex": 3,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "3 \u00f7 4 = 0.75."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q02",
+      "prompt": "Write 3/5 as a decimal.",
+      "choices": [
+        "0.65",
+        "1.67",
+        "0.6",
+        "0.7"
+      ],
+      "correctIndex": 2,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "3 \u00f7 5 = 0.6."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q03",
+      "prompt": "Write 2/5 as a decimal.",
+      "choices": [
+        "2.5",
+        "0.45",
+        "0.5",
+        "0.4"
+      ],
+      "correctIndex": 3,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "2 \u00f7 5 = 0.4."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q04",
+      "prompt": "Write 1/2 as a decimal.",
+      "choices": [
+        "2.0",
+        "0.55",
+        "0.6",
+        "0.5"
+      ],
+      "correctIndex": 3,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "1 \u00f7 2 = 0.5."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q05",
+      "prompt": "Write 7/10 as a decimal.",
+      "choices": [
+        "1.43",
+        "0.8",
+        "0.7",
+        "0.75"
+      ],
+      "correctIndex": 2,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "7 \u00f7 10 = 0.7."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q06",
+      "prompt": "Write 7/10 as a decimal.",
+      "choices": [
+        "1.43",
+        "0.7",
+        "0.8",
+        "0.75"
+      ],
+      "correctIndex": 1,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "7 \u00f7 10 = 0.7."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q07",
+      "prompt": "Write 2/5 as a decimal.",
+      "choices": [
+        "2.5",
+        "0.4",
+        "0.45",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "hint": "Divide the numerator by the denominator.",
+      "solutionSteps": [
+        "2 \u00f7 5 = 0.4."
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "g7-ch04-q08",
+      "prompt": "Add: 6/11 + 5/11",
+      "choices": [
+        "1/11",
+        "11/22",
+        "30/11",
+        "11/11"
+      ],
+      "correctIndex": 3,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(6 + 5) / 11 = 11/11."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q09",
+      "prompt": "Add: 6/8 + 4/8",
+      "choices": [
+        "10/8",
+        "2/8",
+        "10/16",
+        "24/8"
+      ],
+      "correctIndex": 0,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(6 + 4) / 8 = 10/8."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q10",
+      "prompt": "Add: 5/9 + 4/9",
+      "choices": [
+        "9/18",
+        "20/9",
+        "9/9",
+        "1/9"
+      ],
+      "correctIndex": 2,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(5 + 4) / 9 = 9/9."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q11",
+      "prompt": "Add: 3/11 + 2/11",
+      "choices": [
+        "6/11",
+        "1/11",
+        "5/11",
+        "5/22"
+      ],
+      "correctIndex": 2,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(3 + 2) / 11 = 5/11."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q12",
+      "prompt": "Add: 5/11 + 5/11",
+      "choices": [
+        "10/11",
+        "10/22",
+        "0/11",
+        "25/11"
+      ],
+      "correctIndex": 0,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(5 + 5) / 11 = 10/11."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q13",
+      "prompt": "Add: 5/7 + 1/7",
+      "choices": [
+        "6/14",
+        "6/7",
+        "4/7",
+        "5/7"
+      ],
+      "correctIndex": 1,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(5 + 1) / 7 = 6/7."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q14",
+      "prompt": "Add: 6/7 + 1/7",
+      "choices": [
+        "7/14",
+        "7/7",
+        "5/7",
+        "6/7"
+      ],
+      "correctIndex": 1,
+      "hint": "Keep the common denominator and add the numerators.",
+      "solutionSteps": [
+        "(6 + 1) / 7 = 7/7."
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "g7-ch04-q15",
+      "prompt": "Multiply: 5/2 \u00d7 3/4",
+      "choices": [
+        "15/6",
+        "8/6",
+        "15/8",
+        "20/6"
+      ],
+      "correctIndex": 2,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(5\u00d73) / (2\u00d74) = 15/8."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q16",
+      "prompt": "Multiply: 2/3 \u00d7 4/5",
+      "choices": [
+        "10/12",
+        "6/8",
+        "8/8",
+        "8/15"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(2\u00d74) / (3\u00d75) = 8/15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q17",
+      "prompt": "Multiply: 2/2 \u00d7 3/5",
+      "choices": [
+        "6/7",
+        "10/6",
+        "5/7",
+        "6/10"
+      ],
+      "correctIndex": 3,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(2\u00d73) / (2\u00d75) = 6/10."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q18",
+      "prompt": "Multiply: 3/4 \u00d7 4/5",
+      "choices": [
+        "12/20",
+        "7/9",
+        "12/9",
+        "15/16"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(3\u00d74) / (4\u00d75) = 12/20."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q19",
+      "prompt": "Multiply: 5/3 \u00d7 4/5",
+      "choices": [
+        "20/15",
+        "9/8",
+        "25/12",
+        "20/8"
+      ],
+      "correctIndex": 0,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(5\u00d74) / (3\u00d75) = 20/15."
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "g7-ch04-q20",
+      "prompt": "Multiply: 1/5 \u00d7 4/4",
+      "choices": [
+        "5/9",
+        "4/20",
+        "4/9",
+        "9"
+      ],
+      "correctIndex": 1,
+      "hint": "Multiply numerators together and denominators together.",
+      "solutionSteps": [
+        "(1\u00d74) / (5\u00d74) = 4/20."
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}
